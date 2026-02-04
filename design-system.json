@@ -1,0 +1,1744 @@
+{
+  "url": "https://www.notion.com/",
+  "extractedAt": "2026-02-04T07:41:07.945Z",
+  "logo": {
+    "source": "img",
+    "url": "https://images.ctfassets.net/spoqsaf9291f/502ApiNcRHgIwrDU8XRYTQ/497492503acb3fa21bbd9dd1aec193c3/Figma-logo-color.svg",
+    "width": 640,
+    "height": 178,
+    "alt": "",
+    "safeZone": {
+      "top": 8,
+      "right": 16,
+      "bottom": 8,
+      "left": 16
+    }
+  },
+  "favicons": [
+    {
+      "type": "icon",
+      "url": "https://www.notion.com/front-static/favicon.ico",
+      "sizes": null
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.notion.com/front-static/logo-ios.png",
+      "sizes": null
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.notion.com/front-static/logo-ios.png",
+      "sizes": null
+    },
+    {
+      "type": "og:image",
+      "url": "https://www.notion.com/front-static/meta/mwn-og-image.png",
+      "sizes": null
+    },
+    {
+      "type": "twitter:image",
+      "url": "https://www.notion.com/front-static/meta/mwn-og-image.png",
+      "sizes": null
+    }
+  ],
+  "colors": {
+    "semantic": {
+      "secondary": "rgb(230, 243, 254)",
+      "primary": "rgb(0, 117, 222)"
+    },
+    "palette": [
+      {
+        "color": "rgba(0, 0, 0, 0.95)",
+        "normalized": "#000000",
+        "count": 1064,
+        "confidence": "high",
+        "sources": [
+          "globalnavigation_logocontainer",
+          "homepageheromwn_noseyentourage",
+          "homepageheromwn_productimageco"
+        ],
+        "lch": "lch(0% 0 0)",
+        "oklch": "oklch(0% 0 0)"
+      },
+      {
+        "color": "rgb(49, 48, 46)",
+        "normalized": "#31302e",
+        "count": 168,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(19.9% 1.44 90.5)",
+        "oklch": "oklch(30.95% 0.004 84.58)"
+      },
+      {
+        "color": "rgb(163, 158, 152)",
+        "normalized": "#a39e98",
+        "count": 166,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(65.36% 3.84 79.35)",
+        "oklch": "oklch(70.17% 0.01 72.62)"
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "normalized": "#ffffff",
+        "count": 94,
+        "confidence": "high",
+        "sources": [
+          "homepageheromwn_playpausecontr",
+          "homepageheromwn_visuallyhidden",
+          "semantictypography_semantictyp"
+        ],
+        "lch": "lch(100% 0 158.2)",
+        "oklch": "oklch(100% 0 89.88)"
+      },
+      {
+        "color": "rgb(97, 93, 89)",
+        "normalized": "#615d59",
+        "count": 48,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(39.73% 2.97 74.48)",
+        "oklch": "oklch(48.08% 0.008 67.63)"
+      },
+      {
+        "color": "rgb(0, 117, 222)",
+        "normalized": "#0075de",
+        "count": 21,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(49.49% 62.29 281.88)",
+        "oklch": "oklch(56.79% 0.182 254.27)"
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.05)",
+        "normalized": "#000000",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.047)",
+        "normalized": "#000000",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.043)",
+        "normalized": "#000000",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.04)",
+        "normalized": "#000000",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      },
+      {
+        "color": "rgb(0, 57, 107)",
+        "normalized": "#00396b",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      }
+    ],
+    "cssVariables": {
+      "--color-purple-300": {
+        "value": "#d6b6f6",
+        "lch": "lch(78.7% 36.04 310.33)",
+        "oklch": "oklch(82.54% 0.094 307.19)"
+      },
+      "--color-brown-900": {
+        "value": "#523410",
+        "lch": "lch(24.6% 28.95 70.15)",
+        "oklch": "oklch(35.36% 0.066 67.28)"
+      },
+      "--color-pink-500": {
+        "value": "#ff64c8",
+        "lch": "lch(65.4% 72.34 342.21)",
+        "oklch": "oklch(72.99% 0.215 344.12)"
+      },
+      "--color-orange-600": {
+        "value": "#dd5b00",
+        "lch": "lch(54.93% 80.11 53.46)",
+        "oklch": "oklch(62.93% 0.18 44.83)"
+      },
+      "--color-button-primary-background-active": {
+        "value": "#005bab",
+        "lch": "lch(38.59% 49.88 280.42)",
+        "oklch": "oklch(47.27% 0.147 253.35)"
+      },
+      "--color-button-tertiary-text": {
+        "value": "#000000f2",
+        "lch": "lch(0% 0 0 / 0.9490196078431372)",
+        "oklch": "oklch(0% 0 0 / 0.9490196078431372)"
+      },
+      "--color-orange-800": {
+        "value": "#793400",
+        "lch": "lch(30.69% 50.07 56.56)",
+        "oklch": "oklch(41.28% 0.111 48.82)"
+      },
+      "--color-teal-400": {
+        "value": "#2a9d99",
+        "lch": "lch(58.89% 32.44 192.5)",
+        "oklch": "oklch(63.38% 0.098 191.47)"
+      },
+      "--color-alpha-black-100": {
+        "value": "#0000000d",
+        "lch": "lch(0% 0 0 / 0.050980392156862744)",
+        "oklch": "oklch(0% 0 0 / 0.050980392156862744)"
+      },
+      "--color-button-primary-border": {
+        "value": "#fff0"
+      },
+      "--color-purple-800": {
+        "value": "#391c57",
+        "lch": "lch(17.41% 40.87 311.94)",
+        "oklch": "oklch(29.98% 0.103 303.34)"
+      },
+      "--color-alpha-white-400": {
+        "value": "#ffffff4d",
+        "lch": "lch(100% 0 158.2 / 0.30196078431372547)",
+        "oklch": "oklch(100% 0 89.88 / 0.30196078431372547)"
+      },
+      "--color-badge-secondary-text": {
+        "value": "#fff3"
+      },
+      "--color-green-500": {
+        "value": "#1aae39",
+        "lch": "lch(62.33% 76.75 141.21)",
+        "oklch": "oklch(65.56% 0.196 145.41)"
+      },
+      "--color-white": {
+        "value": "#fff",
+        "lch": "lch(100% 0 158.2)",
+        "oklch": "oklch(100% 0 89.88)"
+      },
+      "--color-blue-400": {
+        "value": "#62aef0",
+        "lch": "lch(68.86% 40.28 263.75)",
+        "oklch": "oklch(72.91% 0.123 246.66)"
+      },
+      "--color-link-secondary-text-focus": {
+        "value": "#000000bf",
+        "lch": "lch(0% 0 0 / 0.7490196078431373)",
+        "oklch": "oklch(0% 0 0 / 0.7490196078431373)"
+      },
+      "--color-purple-600": {
+        "value": "#7237ae",
+        "lch": "lch(36.68% 72.41 312.25)",
+        "oklch": "oklch(47.55% 0.181 302.75)"
+      },
+      "--color-alpha-black-600": {
+        "value": "#00000096",
+        "lch": "lch(0% 0 0 / 0.5882352941176471)",
+        "oklch": "oklch(0% 0 0 / 0.5882352941176471)"
+      },
+      "--color-green-900": {
+        "value": "#05210b",
+        "lch": "lch(10.14% 19.35 147.85)",
+        "oklch": "oklch(21.96% 0.054 148.04)"
+      },
+      "--color-border-base": {
+        "value": "#0000001a",
+        "lch": "lch(0% 0 0 / 0.10196078431372549)",
+        "oklch": "oklch(0% 0 0 / 0.10196078431372549)"
+      },
+      "--text-color-extra-light": {
+        "value": "#0003"
+      },
+      "--color-pink-600": {
+        "value": "#d13f9d",
+        "lch": "lch(51.32% 68.14 343.43)",
+        "oklch": "oklch(60.73% 0.204 345.36)"
+      },
+      "--color-secondary": {
+        "value": "#000",
+        "lch": "lch(0% 0 0)",
+        "oklch": "oklch(0% 0 0)"
+      },
+      "--color-alpha-white-100": {
+        "value": "#ffffff0d",
+        "lch": "lch(100% 0 158.2 / 0.050980392156862744)",
+        "oklch": "oklch(100% 0 89.88 / 0.050980392156862744)"
+      },
+      "--color-green-400": {
+        "value": "#68ce7e",
+        "lch": "lch(75.2% 56.16 146.64)",
+        "oklch": "oklch(77% 0.149 148.92)"
+      },
+      "--color-button-secondary-active": {
+        "value": "#93cdfe",
+        "lch": "lch(80.19% 30.53 258.02)",
+        "oklch": "oklch(82.64% 0.092 244.72)"
+      },
+      "--color-alpha-black-500": {
+        "value": "#0000008a",
+        "lch": "lch(0% 0 0 / 0.5411764705882353)",
+        "oklch": "oklch(0% 0 0 / 0.5411764705882353)"
+      },
+      "--color-text-warning": {
+        "value": "#ff6d00",
+        "lch": "lch(63.51% 88.72 54.23)",
+        "oklch": "oklch(70.49% 0.199 45.77)"
+      },
+      "--color-purple-400": {
+        "value": "#ad6ded",
+        "lch": "lch(57.98% 74.12 311.83)",
+        "oklch": "oklch(65.85% 0.19 304.83)"
+      },
+      "--color-orange-200": {
+        "value": "#ffdec4",
+        "lch": "lch(90.55% 18.55 66.11)",
+        "oklch": "oklch(92.14% 0.05 60.35)"
+      },
+      "--color-brown-700": {
+        "value": "#744d2d",
+        "lch": "lch(36.39% 28.49 63.29)",
+        "oklch": "oklch(45.64% 0.07 59.1)"
+      },
+      "--color-yellow-600": {
+        "value": "#e89d01",
+        "lch": "lch(70.37% 76.74 76.12)",
+        "oklch": "oklch(75.13% 0.158 74.79)"
+      },
+      "--color-yellow-800": {
+        "value": "#a16c00",
+        "lch": "lch(49.86% 58.54 76.35)",
+        "oklch": "oklch(57.28% 0.121 75.11)"
+      },
+      "--color-alpha-white-500": {
+        "value": "#ffffff80",
+        "lch": "lch(100% 0 158.2 / 0.5019607843137255)",
+        "oklch": "oklch(100% 0 89.88 / 0.5019607843137255)"
+      },
+      "--color-teal-800": {
+        "value": "#0a4d4b",
+        "lch": "lch(29.11% 20.31 192.78)",
+        "oklch": "oklch(38.15% 0.062 191.72)"
+      },
+      "--color-teal-600": {
+        "value": "#0a7b77",
+        "lch": "lch(46.39% 29.35 191.64)",
+        "oklch": "oklch(52.72% 0.089 190.75)"
+      },
+      "--color-red-800": {
+        "value": "#6f0d00",
+        "lch": "lch(22.54% 52.68 39.9)",
+        "oklch": "oklch(34.78% 0.133 31.81)"
+      },
+      "--color-red-500": {
+        "value": "#f64932",
+        "lch": "lch(56.68% 82.11 38.31)",
+        "oklch": "oklch(65.12% 0.213 30.9)"
+      },
+      "--color-brown-800": {
+        "value": "#654124",
+        "lch": "lch(31.06% 26.86 62.62)",
+        "oklch": "oklch(41.02% 0.066 58.35)"
+      },
+      "--color-alpha-white-700": {
+        "value": "#ffffffbf",
+        "lch": "lch(100% 0 158.2 / 0.7490196078431373)",
+        "oklch": "oklch(100% 0 89.88 / 0.7490196078431373)"
+      },
+      "--color-alpha-white-200": {
+        "value": "#ffffff1a",
+        "lch": "lch(100% 0 158.2 / 0.10196078431372549)",
+        "oklch": "oklch(100% 0 89.88 / 0.10196078431372549)"
+      },
+      "--color-orange-700": {
+        "value": "#ab4a00",
+        "lch": "lch(43.59% 65.09 55.63)",
+        "oklch": "oklch(52.75% 0.145 47.51)"
+      },
+      "--color-yellow-700": {
+        "value": "#c78600",
+        "lch": "lch(60.95% 68.5 76.12)",
+        "oklch": "oklch(66.94% 0.141 74.78)"
+      },
+      "--color-brown-500": {
+        "value": "#9c7054",
+        "lch": "lch(51.03% 26.36 58.33)",
+        "oklch": "oklch(58.3% 0.069 53.4)"
+      },
+      "--color-green-800": {
+        "value": "#0a4216",
+        "lch": "lch(23.73% 35.58 142.91)",
+        "oklch": "oklch(33.31% 0.092 146.44)"
+      },
+      "--color-red-700": {
+        "value": "#b01601",
+        "lch": "lch(37.5% 76.84 41.45)",
+        "oklch": "oklch(48.34% 0.188 30.98)"
+      },
+      "--color-link-primary-text-active": {
+        "value": "#00396b",
+        "lch": "lch(23.63% 34.05 278.05)",
+        "oklch": "oklch(34.25% 0.102 251.82)"
+      },
+      "--color-blue-900": {
+        "value": "#002a4f",
+        "lch": "lch(16.6% 26.66 276.02)",
+        "oklch": "oklch(28.14% 0.081 250.51)"
+      },
+      "--color-teal-300": {
+        "value": "#83cbc9",
+        "lch": "lch(77.13% 23.67 195.03)",
+        "oklch": "oklch(79.43% 0.072 193.56)"
+      },
+      "--color-text-disabled": {
+        "value": "#0000004d",
+        "lch": "lch(0% 0 0 / 0.30196078431372547)",
+        "oklch": "oklch(0% 0 0 / 0.30196078431372547)"
+      },
+      "--color-green-300": {
+        "value": "#abe5b8",
+        "lch": "lch(86.08% 31.66 149.49)",
+        "oklch": "oklch(87.02% 0.086 151.19)"
+      },
+      "--text-color-light": {
+        "value": "#0006"
+      },
+      "--color-purple-700": {
+        "value": "#562983",
+        "lch": "lch(27.31% 57.78 312.32)",
+        "oklch": "oklch(39.03% 0.145 303.2)"
+      },
+      "--color-teal-500": {
+        "value": "#27918d",
+        "lch": "lch(54.66% 30.53 192.18)",
+        "oklch": "oklch(59.81% 0.093 191.21)"
+      },
+      "--color-yellow-500": {
+        "value": "#ffb110",
+        "lch": "lch(77.73% 80.99 77.3)",
+        "oklch": "oklch(81.45% 0.168 76.44)"
+      },
+      "--color-purple-200": {
+        "value": "#eadbfa",
+        "lch": "lch(89.42% 17.03 309.08)",
+        "oklch": "oklch(91.28% 0.045 307.24)"
+      },
+      "--color-red-900": {
+        "value": "#4f0900",
+        "lch": "lch(14.72% 38.5 36.24)",
+        "oklch": "oklch(27.68% 0.103 32.81)"
+      },
+      "--color-alpha-white-600": {
+        "value": "#ffffffa8",
+        "lch": "lch(100% 0 158.2 / 0.6588235294117647)",
+        "oklch": "oklch(100% 0 89.88 / 0.6588235294117647)"
+      },
+      "--color-orange-900": {
+        "value": "#532200",
+        "lch": "lch(19.98% 35.98 54.6)",
+        "oklch": "oklch(31.79% 0.085 49.43)"
+      },
+      "--color-text-normal": {
+        "value": "#000000e6",
+        "lch": "lch(0% 0 0 / 0.9019607843137255)",
+        "oklch": "oklch(0% 0 0 / 0.9019607843137255)"
+      },
+      "--color-yellow-400": {
+        "value": "#ffc95e",
+        "lch": "lch(83.89% 59.96 82.29)",
+        "oklch": "oklch(86.41% 0.138 82.16)"
+      },
+      "--text-color-medium": {
+        "value": "#0009"
+      },
+      "--color-yellow-300": {
+        "value": "#ffd786",
+        "lch": "lch(87.77% 45.16 85.02)",
+        "oklch": "oklch(89.61% 0.109 84.03)"
+      },
+      "--color-teal-900": {
+        "value": "#042b29",
+        "lch": "lch(15.03% 13.97 190.57)",
+        "oklch": "oklch(26.24% 0.042 189.82)"
+      },
+      "--color-green-600": {
+        "value": "#14832b",
+        "lch": "lch(47.69% 61.3 141.54)",
+        "oklch": "oklch(53.33% 0.157 145.59)"
+      },
+      "--color-red-300": {
+        "value": "#ff8b7c",
+        "lch": "lch(70.31% 50.65 33.17)",
+        "oklch": "oklch(76.01% 0.143 28.57)"
+      },
+      "--color-pink-200": {
+        "value": "#ffcdf1",
+        "lch": "lch(87.62% 25.82 334.85)",
+        "oklch": "oklch(90.23% 0.073 336.45)"
+      },
+      "--text-color-dark": {
+        "value": "#111",
+        "lch": "lch(5.06% 0 158.2)",
+        "oklch": "oklch(17.76% 0 89.88)"
+      },
+      "--color-yellow-200": {
+        "value": "#ffe4af",
+        "lch": "lch(91.62% 29.34 86.7)",
+        "oklch": "oklch(92.84% 0.074 83.99)"
+      },
+      "--color-green-200": {
+        "value": "#d0f4d8",
+        "lch": "lch(93.04% 19.42 150.3)",
+        "oklch": "oklch(93.39% 0.053 151.88)"
+      },
+      "--color-red-600": {
+        "value": "#e32d14",
+        "lch": "lch(49.81% 87.79 40.41)",
+        "oklch": "oklch(59.31% 0.219 31.1)"
+      },
+      "--color-banner": {
+        "value": "#ffffffd9",
+        "lch": "lch(100% 0 158.2 / 0.8509803921568627)",
+        "oklch": "oklch(100% 0 89.88 / 0.8509803921568627)"
+      },
+      "--color-purple-500": {
+        "value": "#9849e8",
+        "lch": "lch(48.59% 91.5 312.32)",
+        "oklch": "oklch(58.41% 0.228 302.56)"
+      },
+      "--color-pink-300": {
+        "value": "#ffb5eb",
+        "lch": "lch(82.01% 38.51 335.16)",
+        "oklch": "oklch(85.86% 0.109 336.78)"
+      },
+      "--color-pink-400": {
+        "value": "#ff83dd",
+        "lch": "lch(71.36% 63.06 336.94)",
+        "oklch": "oklch(77.66% 0.182 338.69)"
+      },
+      "--color-red-200": {
+        "value": "#fdd3cd",
+        "lch": "lch(87.91% 16.17 31.59)",
+        "oklch": "oklch(90.1% 0.048 27.59)"
+      },
+      "--color-purple-900": {
+        "value": "#1c0e2c",
+        "lch": "lch(6.71% 22.93 310.46)",
+        "oklch": "oklch(20.15% 0.059 303.01)"
+      },
+      "--color-pink-800": {
+        "value": "#6c1b4f",
+        "lch": "lch(25.37% 42.38 343.68)",
+        "oklch": "oklch(37.35% 0.127 345.61)"
+      },
+      "--color-pink-900": {
+        "value": "#481034",
+        "lch": "lch(15.47% 31.66 343.43)",
+        "oklch": "oklch(28.38% 0.095 345.35)"
+      },
+      "--color-red-400": {
+        "value": "#f77463",
+        "lch": "lch(64.3% 59.25 34.42)",
+        "oklch": "oklch(71.08% 0.164 29.3)"
+      },
+      "--border-color-regular": {
+        "value": "#00000014",
+        "lch": "lch(0% 0 0 / 0.0784313725490196)",
+        "oklch": "oklch(0% 0 0 / 0.0784313725490196)"
+      },
+      "--color-orange-300": {
+        "value": "#ffad71",
+        "lch": "lch(77.49% 49.01 60.73)",
+        "oklch": "oklch(81.48% 0.123 56.21)"
+      },
+      "--color-brown-400": {
+        "value": "#b18164",
+        "lch": "lch(58.01% 27.35 57.22)",
+        "oklch": "oklch(64.35% 0.072 52.17)"
+      },
+      "--color-brown-200": {
+        "value": "#ebd5c5",
+        "lch": "lch(86.64% 11.81 64.67)",
+        "oklch": "oklch(88.68% 0.033 58.35)"
+      },
+      "--color-teal-700": {
+        "value": "#126764",
+        "lch": "lch(39.15% 24.79 192.16)",
+        "oklch": "oklch(46.65% 0.075 191.19)"
+      },
+      "--color-orange-400": {
+        "value": "#ff8a33",
+        "lch": "lch(69.24% 73.78 58.37)",
+        "oklch": "oklch(74.92% 0.17 52.53)"
+      },
+      "--color-pink-700": {
+        "value": "#9d2472",
+        "lch": "lch(37.2% 57.7 344.25)",
+        "oklch": "oklch(48.17% 0.174 346.18)"
+      },
+      "--color-yellow-900": {
+        "value": "#704b00",
+        "lch": "lch(34.96% 45.06 77.29)",
+        "oklch": "oklch(44.29% 0.093 76.4)"
+      },
+      "--color-alpha-white-900": {
+        "value": "#fffffff2",
+        "lch": "lch(100% 0 158.2 / 0.9490196078431372)",
+        "oklch": "oklch(100% 0 89.88 / 0.9490196078431372)"
+      },
+      "--color-brown-600": {
+        "value": "#885d3d",
+        "lch": "lch(43.36% 28.85 61.43)",
+        "oklch": "oklch(51.69% 0.073 56.95)"
+      },
+      "--color-teal-200": {
+        "value": "#bde6e4",
+        "lch": "lch(88.45% 14.06 194.17)",
+        "oklch": "oklch(89.53% 0.043 192.76)"
+      },
+      "--color-brown-300": {
+        "value": "#d9b79f",
+        "lch": "lch(76.75% 18.85 62.75)",
+        "oklch": "oklch(80.29% 0.051 57.12)"
+      },
+      "--color-green-700": {
+        "value": "#0f6220",
+        "lch": "lch(35.87% 48.84 141.91)",
+        "oklch": "oklch(43.45% 0.125 145.8)"
+      }
+    }
+  },
+  "typography": {
+    "styles": [
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "64px (4.00rem)",
+        "weight": 700,
+        "lineHeight": "1.00",
+        "spacing": "-2.125px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "54px (3.38rem)",
+        "weight": 700,
+        "lineHeight": "1.04",
+        "spacing": "-1.875px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Lyon Text",
+        "fallbacks": "Georgia, YuMincho, Yu Mincho, Hiragino Mincho ProN, Hiragino Mincho Pro, Songti TC, Songti SC, SimSun, Nanum Myeongjo, NanumMyeongjo, Batang",
+        "size": "32px (2.00rem)",
+        "weight": 400,
+        "lineHeight": "1.25",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "26px (1.63rem)",
+        "weight": 700,
+        "lineHeight": "1.23",
+        "spacing": "-0.625px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "24px (1.50rem)",
+        "weight": 500,
+        "lineHeight": "0.83",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "22px (1.38rem)",
+        "weight": 700,
+        "lineHeight": "1.27",
+        "spacing": "-0.25px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "20px (1.25rem)",
+        "weight": 400,
+        "lineHeight": "1.40",
+        "spacing": "-0.125px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "20px (1.25rem)",
+        "weight": 600,
+        "lineHeight": "1.40",
+        "spacing": "-0.125px",
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "20px (1.25rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "20px (1.25rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      },
+      {
+        "context": "link",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      },
+      {
+        "context": "button",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      },
+      {
+        "context": "link",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 600,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "15px (0.94rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "15px (0.94rem)",
+        "weight": 600,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "15px (0.94rem)",
+        "weight": 700,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "15px (0.94rem)",
+        "weight": 700,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "14px (0.88rem)",
+        "weight": 500,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "12px (0.75rem)",
+        "weight": 600,
+        "lineHeight": "1.17",
+        "spacing": "0.125px",
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "12px (0.75rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": "0.125px",
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "NotionInter",
+        "fallbacks": "Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Apple Color Emoji, Arial, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "0px (0.00rem)",
+        "weight": 400,
+        "lineHeight": "NaN",
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"lnum\", \"locl\" 0"
+      }
+    ],
+    "sources": {
+      "googleFonts": [],
+      "adobeFonts": false,
+      "variableFonts": false
+    }
+  },
+  "spacing": {
+    "scaleType": "8px",
+    "commonValues": [
+      {
+        "px": "2px",
+        "rem": "0.13rem",
+        "count": 4,
+        "numericValue": 2
+      },
+      {
+        "px": "3px",
+        "rem": "0.19rem",
+        "count": 46,
+        "numericValue": 3
+      },
+      {
+        "px": "4px",
+        "rem": "0.25rem",
+        "count": 115,
+        "numericValue": 4
+      },
+      {
+        "px": "5px",
+        "rem": "0.31rem",
+        "count": 50,
+        "numericValue": 5
+      },
+      {
+        "px": "5.6px",
+        "rem": "0.35rem",
+        "count": 1,
+        "numericValue": 5.6
+      },
+      {
+        "px": "6px",
+        "rem": "0.38rem",
+        "count": 12,
+        "numericValue": 6
+      },
+      {
+        "px": "6.4px",
+        "rem": "0.40rem",
+        "count": 21,
+        "numericValue": 6.4
+      },
+      {
+        "px": "7px",
+        "rem": "0.44rem",
+        "count": 2,
+        "numericValue": 7
+      },
+      {
+        "px": "8px",
+        "rem": "0.50rem",
+        "count": 39,
+        "numericValue": 8
+      },
+      {
+        "px": "11px",
+        "rem": "0.69rem",
+        "count": 6,
+        "numericValue": 11
+      },
+      {
+        "px": "12px",
+        "rem": "0.75rem",
+        "count": 5,
+        "numericValue": 12
+      },
+      {
+        "px": "14px",
+        "rem": "0.88rem",
+        "count": 2,
+        "numericValue": 14
+      },
+      {
+        "px": "15px",
+        "rem": "0.94rem",
+        "count": 2,
+        "numericValue": 15
+      },
+      {
+        "px": "16px",
+        "rem": "1.00rem",
+        "count": 40,
+        "numericValue": 16
+      },
+      {
+        "px": "24px",
+        "rem": "1.50rem",
+        "count": 44,
+        "numericValue": 24
+      },
+      {
+        "px": "32px",
+        "rem": "2.00rem",
+        "count": 6,
+        "numericValue": 32
+      },
+      {
+        "px": "36px",
+        "rem": "2.25rem",
+        "count": 5,
+        "numericValue": 36
+      },
+      {
+        "px": "64px",
+        "rem": "4.00rem",
+        "count": 10,
+        "numericValue": 64
+      },
+      {
+        "px": "80px",
+        "rem": "5.00rem",
+        "count": 2,
+        "numericValue": 80
+      },
+      {
+        "px": "96px",
+        "rem": "6.00rem",
+        "count": 2,
+        "numericValue": 96
+      }
+    ]
+  },
+  "borderRadius": {
+    "values": [
+      {
+        "value": "4px",
+        "count": 27,
+        "elements": [
+          "button",
+          "span",
+          "a",
+          "input"
+        ],
+        "confidence": "high",
+        "numericValue": 4
+      },
+      {
+        "value": "5px",
+        "count": 60,
+        "elements": [
+          "a",
+          "list",
+          "menuitem",
+          "div",
+          "status"
+        ],
+        "confidence": "high",
+        "numericValue": 5
+      },
+      {
+        "value": "8px",
+        "count": 63,
+        "elements": [
+          "div",
+          "a",
+          "span",
+          "button",
+          "tab"
+        ],
+        "confidence": "high",
+        "numericValue": 8
+      },
+      {
+        "value": "12px 0px 0px",
+        "count": 12,
+        "elements": [
+          "video",
+          "picture",
+          "div"
+        ],
+        "confidence": "high",
+        "numericValue": 12
+      },
+      {
+        "value": "12px 12px 0px 0px",
+        "count": 1,
+        "elements": [
+          "picture"
+        ],
+        "confidence": "low",
+        "numericValue": 12
+      },
+      {
+        "value": "12px",
+        "count": 24,
+        "elements": [
+          "div",
+          "button",
+          "image",
+          "modal",
+          "a"
+        ],
+        "confidence": "high",
+        "numericValue": 12
+      },
+      {
+        "value": "16px",
+        "count": 9,
+        "elements": [
+          "div",
+          "Notion Agent",
+          "article"
+        ],
+        "confidence": "medium",
+        "numericValue": 16
+      },
+      {
+        "value": "1000px",
+        "count": 2,
+        "elements": [
+          "badge"
+        ],
+        "confidence": "low",
+        "numericValue": 1000
+      },
+      {
+        "value": "50%",
+        "count": 2,
+        "elements": [
+          "button",
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 50
+      },
+      {
+        "value": "100%",
+        "count": 11,
+        "elements": [
+          "span",
+          "tab"
+        ],
+        "confidence": "high",
+        "numericValue": 100
+      }
+    ]
+  },
+  "borders": {
+    "combinations": [
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgba(0, 0, 0, 0.1)",
+        "count": 13,
+        "elements": [
+          "div",
+          "a",
+          "button"
+        ],
+        "confidence": "high"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0)",
+        "count": 9,
+        "elements": [
+          "button"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "1px 0px 0px 1px",
+        "style": "solid none none solid",
+        "color": "rgba(0, 0, 0, 0.1)",
+        "count": 9,
+        "elements": [
+          "video",
+          "picture"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "1px 0px 0px",
+        "style": "solid none none",
+        "color": "rgba(0, 0, 0, 0.1)",
+        "count": 3,
+        "elements": [
+          "presentation"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "0px 1px 1px 0px",
+        "style": "none solid solid none",
+        "color": "rgba(0, 0, 0, 0.9)",
+        "count": 3,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgba(0, 0, 0, 0.075)",
+        "count": 2,
+        "elements": [
+          "span"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "2px",
+        "style": "inset",
+        "color": "rgba(0, 0, 0, 0.95)",
+        "count": 2,
+        "elements": [
+          "iframe"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px 1px 0px",
+        "style": "solid solid none",
+        "color": "rgba(0, 0, 0, 0.1)",
+        "count": 1,
+        "elements": [
+          "picture"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(192, 192, 192)",
+        "count": 1,
+        "elements": [
+          "fieldset"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(221, 221, 221)",
+        "count": 1,
+        "elements": [
+          "input"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "2px",
+        "style": "solid",
+        "color": "rgb(246, 245, 244)",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "shadows": [
+    {
+      "shadow": "rgba(0, 0, 0, 0.04) 0px 4px 18px 0px, rgba(0, 0, 0, 0.027) 0px 2.025px 7.84688px 0px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px 0px, rgba(0, 0, 0, 0.01) 0px 0.175px 1.04062px 0px",
+      "count": 13,
+      "confidence": "high"
+    },
+    {
+      "shadow": "rgba(0, 0, 0, 0.08) 0px 20px 50px 0px, rgba(0, 0, 0, 0.04) 0px 6px 16px 0px",
+      "count": 3,
+      "confidence": "medium"
+    },
+    {
+      "shadow": "rgba(0, 0, 0, 0.01) 0px 1px 3px 0px, rgba(0, 0, 0, 0.02) 0px 3px 7px 0px, rgba(0, 0, 0, 0.02) 0px 7px 15px 0px, rgba(0, 0, 0, 0.04) 0px 14px 28px 0px, rgba(0, 0, 0, 0.05) 0px 23px 52px 0px",
+      "count": 3,
+      "confidence": "medium"
+    },
+    {
+      "shadow": "rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+      "count": 1,
+      "confidence": "low"
+    },
+    {
+      "shadow": "rgba(0, 0, 0, 0.03) 0px 3px 9px 0px, rgba(0, 0, 0, 0.016) 0px 0.7px 1.4625px 0px",
+      "count": 1,
+      "confidence": "low"
+    }
+  ],
+  "components": {
+    "buttons": [
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(0, 117, 222)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "4px 14px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(255, 255, 255, 0)",
+            "boxShadow": "none",
+            "outline": "rgb(255, 255, 255) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-secondary-text-hover,var(--color-link-hover-from-inherited))",
+            "backgroundColor": "rgba(255, 255, 255, 0.24)",
+            "opacity": "0",
+            "transform": "scale(1.05)",
+            "boxShadow": "var(--shadow-level-200)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 9px, rgba(0, 0, 0, 0) 0px 0.7px 1.4625px",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "0",
+            "boxShadow": "var(--shadow-level-200)",
+            "outline": "2px solid var(--color-link-primary-text,var(--color-link))",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "16px",
+        "classes": "button_button__atjat button_buttonVariantPrimary__",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(230, 243, 254)",
+            "color": "rgb(0, 91, 171)",
+            "padding": "11px 20px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(255, 255, 255, 0)",
+            "boxShadow": "none",
+            "outline": "rgb(0, 91, 171) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-secondary-text-hover,var(--color-link-hover-from-inherited))",
+            "backgroundColor": "rgba(255, 255, 255, 0.24)",
+            "opacity": "0",
+            "transform": "scale(1.05)",
+            "boxShadow": "var(--shadow-level-200)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 9px, rgba(0, 0, 0, 0) 0px 0.7px 1.4625px",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "0",
+            "boxShadow": "var(--shadow-level-200)",
+            "outline": "2px solid var(--color-link-primary-text,var(--color-link))",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "16px",
+        "classes": "button_button__atjat button_buttonVariantSecondary",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(0, 0, 0, 0.05)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(255, 255, 255)",
+            "boxShadow": "none",
+            "outline": "rgb(255, 255, 255) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "1",
+            "transform": "scale(1.05)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "outline": "0px",
+            "boxShadow": "var(--shadow-level-200)",
+            "opacity": "1"
+          }
+        },
+        "fontWeight": "400",
+        "fontSize": "16px",
+        "classes": "HomepageHeroMWN_playPauseController__q7a1p",
+        "confidence": "high"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(255, 255, 255, 0)",
+            "color": "rgba(0, 0, 0, 0.95)",
+            "padding": "8px 16px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(255, 255, 255, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(0, 0, 0, 0.95) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-secondary-text-hover,var(--color-link-hover-from-inherited))",
+            "backgroundColor": "rgba(255, 255, 255, 0.24)",
+            "opacity": "0",
+            "transform": "scale(1.05)",
+            "boxShadow": "var(--shadow-level-200)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 9px, rgba(0, 0, 0, 0) 0px 0.7px 1.4625px",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "0",
+            "boxShadow": "var(--shadow-level-200)",
+            "outline": "2px solid var(--color-link-primary-text,var(--color-link))",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "16px",
+        "classes": "semanticTypography_semanticTypography__mWJkv seman",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgba(0, 0, 0, 0.95)",
+            "padding": "4px 14px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(0, 0, 0, 0.1)",
+            "boxShadow": "none",
+            "outline": "rgba(0, 0, 0, 0.95) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-secondary-text-hover,var(--color-link-hover-from-inherited))",
+            "backgroundColor": "rgba(255, 255, 255, 0.24)",
+            "opacity": "0",
+            "transform": "scale(1.05)",
+            "boxShadow": "var(--shadow-level-200)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 9px, rgba(0, 0, 0, 0) 0px 0.7px 1.4625px",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "0",
+            "boxShadow": "var(--shadow-level-200)",
+            "outline": "2px solid var(--color-link-primary-text,var(--color-link))",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "16px",
+        "classes": "button_button__atjat button_buttonVariantTertiary_",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0.54)",
+            "padding": "6px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(0, 0, 0, 0.54) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "color": "var(--color-link-secondary-text-hover,var(--color-link-hover-from-inherited))",
+            "backgroundColor": "rgba(255, 255, 255, 0.24)",
+            "opacity": "0",
+            "transform": "scale(1.05)",
+            "boxShadow": "var(--shadow-level-200)"
+          },
+          "active": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "transform": "scale(0.9)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 9px, rgba(0, 0, 0, 0) 0px 0.7px 1.4625px",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          },
+          "focus": {
+            "color": "var(--color-link-primary-text-hover,var(--color-link-hover))",
+            "opacity": "0",
+            "boxShadow": "var(--shadow-level-200)",
+            "outline": "2px solid var(--color-link-primary-text,var(--color-link))",
+            "backgroundColor": "rgba(255, 255, 255, 0.32)"
+          }
+        },
+        "fontWeight": "400",
+        "fontSize": "14px",
+        "classes": "button_button__atjat button_buttonVariantSimple__h",
+        "confidence": "medium"
+      }
+    ],
+    "inputs": {
+      "text": [
+        {
+          "specificType": "number",
+          "states": {
+            "default": {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "border": "1px solid rgb(221, 221, 221)",
+              "borderRadius": "4px",
+              "padding": "6px",
+              "boxShadow": "none",
+              "outline": "rgba(0, 0, 0, 0.9) none 0px"
+            },
+            "focus": {}
+          }
+        }
+      ],
+      "checkbox": [
+        {
+          "specificType": "checkbox",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.9)",
+              "border": "0px none rgba(0, 0, 0, 0.9)",
+              "borderRadius": "0px",
+              "padding": "0px",
+              "boxShadow": "none",
+              "outline": "rgba(0, 0, 0, 0.9) none 0px"
+            },
+            "focus": {
+              "outline": "0px",
+              "boxShadow": "none"
+            }
+          }
+        }
+      ],
+      "radio": [],
+      "select": []
+    },
+    "links": [
+      {
+        "color": "rgba(0, 0, 0, 0.95)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgba(0, 0, 0, 0.95)",
+            "textDecoration": "underline"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text,var(--color-link))",
+            "textDecoration": "underline"
+          }
+        }
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "textDecoration": "none",
+        "fontWeight": "500",
+        "states": {
+          "default": {
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text,var(--color-link))",
+            "textDecoration": "underline"
+          }
+        }
+      },
+      {
+        "color": "rgb(0, 91, 171)",
+        "textDecoration": "none",
+        "fontWeight": "500",
+        "states": {
+          "default": {
+            "color": "rgb(0, 91, 171)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text,var(--color-link))",
+            "textDecoration": "underline"
+          }
+        }
+      },
+      {
+        "color": "rgb(0, 117, 222)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(0, 117, 222)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text,var(--color-link))",
+            "textDecoration": "underline"
+          }
+        }
+      },
+      {
+        "color": "rgb(49, 48, 46)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(49, 48, 46)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "var(--color-link-primary-text,var(--color-link))",
+            "textDecoration": "underline"
+          }
+        }
+      }
+    ],
+    "badges": {
+      "all": [
+        {
+          "backgroundColor": "rgb(242, 249, 255)",
+          "color": "rgb(0, 91, 171)",
+          "padding": "2px 7px",
+          "borderRadius": "1000px",
+          "border": "0px none rgb(0, 91, 171)",
+          "fontSize": "12px",
+          "fontWeight": "600",
+          "lineHeight": "14px",
+          "textTransform": "none",
+          "letterSpacing": "0.125px",
+          "variant": "neutral",
+          "styleType": "subtle",
+          "isRounded": true,
+          "classes": "badge_badgeTertiaryRounded__WR4Ug bentoCarousel_ba",
+          "confidence": "high"
+        }
+      ],
+      "byVariant": {
+        "error": [],
+        "warning": [],
+        "success": [],
+        "info": [],
+        "neutral": [
+          {
+            "backgroundColor": "rgb(242, 249, 255)",
+            "color": "rgb(0, 91, 171)",
+            "padding": "2px 7px",
+            "borderRadius": "1000px",
+            "border": "0px none rgb(0, 91, 171)",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "14px",
+            "textTransform": "none",
+            "letterSpacing": "0.125px",
+            "variant": "neutral",
+            "styleType": "subtle",
+            "isRounded": true,
+            "classes": "badge_badgeTertiaryRounded__WR4Ug bentoCarousel_ba",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  },
+  "breakpoints": [
+    {
+      "px": "375px"
+    },
+    {
+      "px": "400px"
+    },
+    {
+      "px": "440px"
+    },
+    {
+      "px": "600px"
+    },
+    {
+      "px": "712px"
+    },
+    {
+      "px": "725px"
+    },
+    {
+      "px": "768px"
+    },
+    {
+      "px": "839px"
+    },
+    {
+      "px": "840px"
+    },
+    {
+      "px": "942px"
+    },
+    {
+      "px": "1080px"
+    },
+    {
+      "px": "1200px"
+    },
+    {
+      "px": "1280px"
+    },
+    {
+      "px": "1300px"
+    },
+    {
+      "px": "1440px"
+    },
+    {
+      "px": "1480px"
+    }
+  ],
+  "iconSystem": [
+    {
+      "name": "SVG Icons",
+      "type": "svg"
+    }
+  ],
+  "frameworks": []
+}
